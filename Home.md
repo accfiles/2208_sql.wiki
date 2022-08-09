@@ -1,4 +1,4 @@
-# SQL Query Tuning wiki pages
+# SQL Query Tuning wiki
 
 Here we will share any additional files that need to be downloaded during class.
 
