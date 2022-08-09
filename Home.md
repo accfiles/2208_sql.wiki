@@ -2,7 +2,7 @@
 
 Here we will share any additional files that need to be downloaded during class.
 
-## Database backup files
+## Database files
 
 (zipped .bak files, **already loaded** in the remote virtual machine for class)
 
