@@ -2,9 +2,9 @@
 
 Here we will share any additional files that need to be downloaded during class.
 
-## Database files
+## Database backup files
 
-(already loaded in the remote virtual machine for class)
+(zipped .bak files, already loaded in the remote virtual machine for class)
 
 * https://lib.accelebrate.com/202208_CRSP/setup/AdventureWorks_Full.bak
 * https://lib.accelebrate.com/202208_CRSP/setup/AdventureWorks2017.bak
