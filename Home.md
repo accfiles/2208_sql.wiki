@@ -16,3 +16,4 @@ SQL scripts (**already loaded** in the VM)
 * https://lib.accelebrate.com/202208_CRSP/setup/Fritchey-book-files.zip
 * https://lib.accelebrate.com/202208_CRSP/setup/make_big_adventure.sql
 * https://lib.accelebrate.com/202208_CRSP/setup/Restore%20Proseware.sql
+* 
